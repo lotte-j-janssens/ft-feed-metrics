@@ -1,0 +1,1 @@
+Neovim Lua module that scans gzipped feed reader logs for filetype override mappings and emits Prometheus counter lines, with a -q quiet toggle for silent runs.
