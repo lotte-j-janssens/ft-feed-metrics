@@ -1,0 +1,9 @@
+dist/
+node_modules/
+*.swo
+*.log
+out/
+*.orig
+.env.local
+lazy-lock.json
+.DS_Store
